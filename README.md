@@ -1,19 +1,15 @@
-# CodeFlow | Visual Algorithm Debugger
-> A Vitarn-HQ Project Factory Production
+# CodeFlow — Vitharn Labs prototype
 
-![EdTech Dashboard](https://img.shields.io/badge/UI-Pro_Focus_Dark-indigo)
-![Interactive](https://img.shields.io/badge/Logic-Visual_DSA-blue)
-![Project Type](https://img.shields.io/badge/Category-Education-green)
+> Local algorithm visualizer. This is not a production service.
 
-## 🌟 Introduction
-CodeFlow is an interactive learning platform designed to make algorithms intuitive. It visualizes the step-by-step execution of data structures and algorithms, helping students master the core concepts of computer science through direct visual feedback.
+## Run the isolated UI
 
-## 📁 Project Structure
-- `code/frontend/`: Interactive React-based algorithm visualizer.
-- `docs/`: Technical specifications and DSA learning reports.
+```sh
+cd code/frontend
+npm install --ignore-scripts
+npm run dev -- --host 127.0.0.1
+# Build
+npm run build
+```
 
-## 🚀 Quick Start
-1. Start the visualizer: `cd code/frontend && npm run dev`
-
----
-© 2026 Vitarn-HQ. All rights reserved.
+See [audit findings](docs/Labs-Audit.md) for actual implemented capabilities, limits and test evidence. Original design intent remains under docs/Abstract.md. Backend examples, where present, are not required for the browser prototype and are not authorized for production use.

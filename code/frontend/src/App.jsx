@@ -33,6 +33,7 @@ function App() {
       }
       setSorted(prev => [...prev, arr.length - i - 1]);
     }
+    setSorted(prev => [...prev, 0]);
     setSorting(false);
     setComparing([]);
   };
@@ -47,7 +48,7 @@ function App() {
           <h1 className="text-xl font-black text-white tracking-tighter">CODE<span className="text-indigo-500">FLOW</span></h1>
         </div>
         <div className="flex gap-4">
-          <button onClick={resetArray} className="flex items-center gap-2 text-xs bg-white/5 px-4 py-2 rounded-md hover:bg-white/10 transition">
+          <button onClick={resetArray} disabled={sorting} className="flex items-center gap-2 text-xs bg-white/5 px-4 py-2 rounded-md hover:bg-white/10 transition">
             <RotateCcw size={14} /> New Array
           </button>
           <button 
